@@ -62,7 +62,7 @@ runtime_transform = v2.Compose([
     v2.ToDtype(torch.float32, scale=True),
     v2.Normalize(mean=[0.5, 0.5, 0.5], std=[0.5, 0.5, 0.5]) 
 ])
-
+```
 Key Engineering Takeaways
 Overpowering the Critic is Safe: In standard DCGANs, a superior Discriminator destroys the Generator. In WGAN-GP, a perfectly optimized Critic provides smooth, infinite continuous gradients that serve as a clear guiding slope for structural exploration.
 
